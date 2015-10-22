@@ -1,5 +1,5 @@
 # The SQLiteStmt class
-
+as of v0.1.0
 ## Introduction
 
 Represents a prepared statement.
