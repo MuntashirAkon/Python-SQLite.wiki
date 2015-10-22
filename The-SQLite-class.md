@@ -1,6 +1,6 @@
 
 # The SQLite class
-
+as of v0.1.0
 ## Introduction
 
 Represents a connection between Python3 and a SQLite3 database.
